@@ -1,10 +1,10 @@
-#  M01: Robotics Hardware and Software Introduction
+Assembling and Calibrating the PiDog
 
 ## Overview
-Introduces the core physical and software building blocks of modern robotic systems, including sensor-actuator loops, embedded compute platforms, and robotics middleware.
+Covers physical assembly, mechanical linkage setup, servo zero-position calibration, and baseline sensor and actuator verification for the PiDog quadruped robot.
 
 ## Key Topics Covered
-* **Hardware Architecture:** Actuators, motors, microcontrollers vs. onboard compute, and proprioceptive, exteroceptive sensors (IMU, LiDAR, encoders, cameras).
-* **Software Stack:** Robotics middleware setup (e.g. ROS, ROS 2), publish-subscribe communication, and hardware-software interfacing.
-* **Simulation & Verification:** Testing basic sensor data streams and control commands in simulation or bench setup. 
+* **Mechanical Assembly:** Chassis build, leg linkage routing, cable management, and fastener/joint checks to prevent binding.
+* **Servo Zeroing & Calibration:** Centering servos before horn attachment, recording joint offset values, and verifying neutral standing posture.
+* **Hardware & Sensor Bring-Up:** Checking power distribution, servo channels, IMU, ultrasonic, touch, audio feedback as applicable, and safe test routines.
 
